@@ -4,7 +4,6 @@
   "regions": ["sin1"],
   "functions": {
     "app/api/**/*.ts": {
-      "runtime": "nodejs22.x",
       "maxDuration": 30
     }
   }

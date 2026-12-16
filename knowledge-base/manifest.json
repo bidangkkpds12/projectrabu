@@ -1,0 +1,267 @@
+{
+  "manifestVersion": "1.2.0",
+  "institution": "Dinas Ketahanan Pangan Kabupaten Deli Serdang",
+  "updatedAt": "2026-12-15T08:00:00+07:00",
+  "documents": [
+    {
+      "docId": "PUB-PLY-001",
+      "title": "Standar Pelayanan Registrasi Pangan Segar Asal Tumbuhan (PSAT-PDUK)",
+      "category": "Pelayanan Publik",
+      "accessMode": "PUBLIC",
+      "documentNumber": "SK-KETAPANG/045/2026",
+      "version": "2.1",
+      "effectiveDate": "2026-02-01",
+      "status": "Published",
+      "workUnit": "Bidang Keamanan Pangan",
+      "filePath": "knowledge-base/public/pelayanan/layanan-keamanan-pangan-psat.md",
+      "format": "md",
+      "tags": [
+        "PSAT",
+        "registrasi",
+        "keamanan pangan",
+        "perizinan",
+        "OSS"
+      ],
+      "summary": "Persyaratan, alur layanan, jangka waktu, biaya, dan kontak pendaftaran PSAT-PDUK bagi pelaku usaha pangan.",
+      "updatedAt": "2026-12-01T09:00:00+07:00"
+    },
+    {
+      "docId": "PUB-REG-002",
+      "title": "Ringkasan Peraturan Daerah tentang Penyelenggaraan Cadangan Pangan Daerah",
+      "category": "Regulasi Publik",
+      "accessMode": "PUBLIC",
+      "documentNumber": "PERDA-KETAPANG/12/2025",
+      "version": "1.0",
+      "effectiveDate": "2025-11-10",
+      "status": "Published",
+      "workUnit": "Bidang Ketersediaan dan Kerawanan Pangan",
+      "filePath": "knowledge-base/public/regulasi/perda-cadangan-pangan-daerah.md",
+      "format": "md",
+      "tags": [
+        "cadangan pangan",
+        "perda",
+        "lumbung pangan",
+        "bantuan pangan"
+      ],
+      "summary": "Ketentuan umum, pengelolaan cadangan pangan pemerintah daerah, dan hak masyarakat atas bantuan pangan.",
+      "updatedAt": "2026-11-15T10:30:00+07:00"
+    },
+    {
+      "docId": "PUB-FAQ-003",
+      "title": "FAQ Pelayanan Publik, Jam Layanan, dan Kontak Resmi Dinas Ketapang",
+      "category": "FAQ Layanan",
+      "accessMode": "PUBLIC",
+      "documentNumber": "INF-KETAPANG/009/2026",
+      "version": "3.0",
+      "effectiveDate": "2026-07-01",
+      "status": "Published",
+      "workUnit": "Sekretariat / Subbagian Umum dan Pelayanan Informasi",
+      "filePath": "knowledge-base/public/faq/faq-pelayanan-publik-ketapang.md",
+      "format": "md",
+      "tags": [
+        "FAQ",
+        "kontak",
+        "jam layanan",
+        "pengaduan",
+        "biaya"
+      ],
+      "summary": "Pertanyaan yang sering diajukan masyarakat seputar layanan Dinas Ketapang, lokasi, hotline, dan mekanisme pengaduan.",
+      "updatedAt": "2026-12-10T14:00:00+07:00"
+    },
+    {
+      "docId": "PUB-PLY-004",
+      "title": "Pedoman dan Jadwal Gerakan Pangan Murah (GPM) Tahun 2026",
+      "category": "Pelayanan Publik",
+      "accessMode": "PUBLIC",
+      "documentNumber": "SE-KETAPANG/088/2026",
+      "version": "1.1",
+      "effectiveDate": "2026-03-01",
+      "status": "Published",
+      "workUnit": "Bidang Distribusi dan Harga Pangan",
+      "filePath": "knowledge-base/public/pelayanan/jadwal-gerai-pangan-murah-2026.txt",
+      "format": "txt",
+      "tags": [
+        "GPM",
+        "pangan murah",
+        "stabilisasi harga",
+        "jadwal"
+      ],
+      "summary": "Informasi jadwal pelaksanaan Gerakan Pangan Murah, komoditas subsidi, dan syarat pembelian bagi warga.",
+      "updatedAt": "2026-12-05T11:00:00+07:00"
+    },
+    {
+      "docId": "PUB-REG-005",
+      "title": "Pedoman Pelayanan Pengujian Pangan Versi Lama (Tidak Berlaku)",
+      "category": "Regulasi Publik",
+      "accessMode": "PUBLIC",
+      "documentNumber": "SK-KETAPANG/011/2023",
+      "version": "1.0",
+      "effectiveDate": "2023-01-15",
+      "status": "Archived",
+      "workUnit": "Bidang Keamanan Pangan",
+      "filePath": "knowledge-base/public/regulasi/pedoman-layanan-lama-v1.md",
+      "format": "md",
+      "tags": [
+        "arsip",
+        "versi lama"
+      ],
+      "summary": "Dokumen arsip versi 1.0 yang telah digantikan oleh SK-KETAPANG/045/2026.",
+      "updatedAt": "2024-01-10T08:00:00+07:00"
+    },
+    {
+      "docId": "PUB-REG-006",
+      "title": "Peraturan Badan Pangan Nasional Nomor 5 Tahun 2025 tentang Pengelolaan Sistem Distribusi Pangan",
+      "category": "Regulasi Publik",
+      "accessMode": "PUBLIC",
+      "documentNumber": "PERBADAN-BAPANAS/5/2025",
+      "version": "1.0",
+      "effectiveDate": "2025-07-02",
+      "status": "Published",
+      "workUnit": "Bidang Distribusi dan Harga Pangan",
+      "filePath": "knowledge-base/public/regulasi/perbadan-bapanas-05-2025-distribusi-pangan.md",
+      "format": "md",
+      "tags": [
+        "distribusi pangan",
+        "Bapanas",
+        "Peraturan Badan",
+        "stabilisasi pasokan",
+        "pembinaan",
+        "pengawasan",
+        "pengendalian",
+        "fasilitasi"
+      ],
+      "summary": "Peraturan Badan Pangan Nasional Nomor 5 Tahun 2025 (BNRI Tahun 2025 Nomor 465) tentang Pengelolaan Sistem Distribusi Pangan beserta Lampiran I NSPK.",
+      "updatedAt": "2026-12-16T13:52:49+07:00"
+    },
+    {
+      "docId": "INT-SOP-001",
+      "title": "SOP Penyaluran Cadangan Pangan Pemerintah Daerah (CPPD) Kondisi Darurat",
+      "category": "SOP Internal",
+      "accessMode": "INTERNAL",
+      "documentNumber": "SOP-KETAPANG/014/2026",
+      "version": "2.0",
+      "effectiveDate": "2026-01-20",
+      "status": "Published",
+      "workUnit": "Bidang Ketersediaan dan Kerawanan Pangan",
+      "filePath": "knowledge-base/internal/sop/sop-distribusi-cadangan-pangan.md",
+      "format": "md",
+      "tags": [
+        "SOP",
+        "CPPD",
+        "darurat",
+        "bencana",
+        "distribusi"
+      ],
+      "summary": "Prosedur operasional standar verifikasi lapangan, penerbitan BA serah terima, dan penyaluran CPPD oleh ASN.",
+      "updatedAt": "2026-11-20T13:15:00+07:00"
+    },
+    {
+      "docId": "INT-REG-002",
+      "title": "Petunjuk Teknis Pengawasan Keamanan Pangan Segar di Pasar dan Ritel",
+      "category": "Regulasi Internal",
+      "accessMode": "INTERNAL",
+      "documentNumber": "JUKNIS-KETAPANG/027/2026",
+      "version": "1.3",
+      "effectiveDate": "2026-04-05",
+      "status": "Published",
+      "workUnit": "Tim Pengawas Mutu dan Keamanan Pangan",
+      "filePath": "knowledge-base/internal/regulasi/juknis-pengawasan-pangan-segar.md",
+      "format": "md",
+      "tags": [
+        "juknis",
+        "pengawasan",
+        "rapid test",
+        "residu pestisida"
+      ],
+      "summary": "Tata cara pengambilan sampel, pengujian cepat rapid test kit, dan berita acara tindak lanjut pengawasan.",
+      "updatedAt": "2026-12-02T16:40:00+07:00"
+    },
+    {
+      "docId": "INT-ADM-003",
+      "title": "Pedoman Penyusunan Laporan Kinerja (LAKIP) dan SPJ Kegiatan ASN",
+      "category": "Administrasi ASN",
+      "accessMode": "INTERNAL",
+      "documentNumber": "PED-KETAPANG/005/2026",
+      "version": "1.2",
+      "effectiveDate": "2026-01-05",
+      "status": "Published",
+      "workUnit": "Sekretariat / Subbagian Perencanaan dan Keuangan",
+      "filePath": "knowledge-base/internal/administrasi/panduan-laporan-kinerja-lakip.md",
+      "format": "md",
+      "tags": [
+        "LAKIP",
+        "SPJ",
+        "keuangan",
+        "pelaporan",
+        "ASN"
+      ],
+      "summary": "Format penyusunan laporan kinerja triwulanan, kelengkapan SPJ perjalanan dinas, dan tenggat pelaporan ASN.",
+      "updatedAt": "2026-12-08T10:00:00+07:00"
+    },
+    {
+      "docId": "INT-TPL-004",
+      "title": "Template Resmi Nota Dinas dan Surat Perintah Tugas ASN Dinas Ketapang",
+      "category": "Template Administrasi",
+      "accessMode": "INTERNAL",
+      "documentNumber": "TPL-KETAPANG/002/2026",
+      "version": "1.0",
+      "effectiveDate": "2026-01-02",
+      "status": "Published",
+      "workUnit": "Sekretariat / Subbagian Umum dan Kepegawaian",
+      "filePath": "knowledge-base/internal/template/template-nota-dinas-ketapang.md",
+      "format": "md",
+      "tags": [
+        "template",
+        "nota dinas",
+        "SPT",
+        "tata naskah dinas"
+      ],
+      "summary": "Standar tata naskah dinas elektronik untuk Nota Dinas dan Surat Perintah Tugas di lingkungan Dinas Ketapang.",
+      "updatedAt": "2026-10-12T09:20:00+07:00"
+    },
+    {
+      "docId": "INT-SOP-005",
+      "title": "Rancangan SOP Pengadaan Gabah Kering Panen Tahun Anggaran 2027",
+      "category": "SOP Internal",
+      "accessMode": "INTERNAL",
+      "documentNumber": "DRAFT-KETAPANG/099/2026",
+      "version": "0.4",
+      "effectiveDate": "2027-01-01",
+      "status": "Draft",
+      "workUnit": "Bidang Ketersediaan dan Kerawanan Pangan",
+      "filePath": "knowledge-base/internal/regulasi/draft-sop-pengadaan-gabah-2027.md",
+      "format": "md",
+      "tags": [
+        "draft",
+        "pengadaan",
+        "gabah"
+      ],
+      "summary": "Dokumen rancangan yang belum disahkan (status Draft) dan tidak boleh dijadikan rujukan operasional.",
+      "updatedAt": "2026-12-14T17:00:00+07:00"
+    },
+    {
+      "docId": "PUB-DATA-2026-001",
+      "title": "Data Ketersediaan Pangan Kabupaten Deli Serdang Tahun 2026",
+      "category": "Data Ketersediaan Pangan",
+      "accessMode": "PUBLIC",
+      "documentNumber": "DATA-2026",
+      "version": "1.0",
+      "effectiveDate": "2026-01-01",
+      "status": "Published",
+      "workUnit": "Bidang Ketersediaan dan Kerawanan Pangan",
+      "filePath": "knowledge-base/public/faq/Resume Januari sd Desember 2026 (MASTER).xlsx",
+      "format": "xlsx",
+      "tags": [
+        "ketersediaan pangan",
+        "neraca pangan wilayah",
+        "stok pangan",
+        "kebutuhan pangan",
+        "surplus pangan",
+        "defisit pangan",
+        "Deli Serdang"
+      ],
+      "summary": "Data ketersediaan pangan Kabupaten Deli Serdang periode Januari sampai Desember 2026, mencakup stok awal, produksi, total ketersediaan, kebutuhan, serta surplus dan defisit pangan.",
+      "updatedAt": "2026-12-16T00:00:00+07:00"
+    }
+  ]
+}
